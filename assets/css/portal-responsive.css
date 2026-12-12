@@ -1,0 +1,167 @@
+/* =========================================================
+   EAST RAND VETERAN — FINAL PORTAL RESPONSIVE LAYER (V67)
+   Loaded after portal and page-specific CSS for every role.
+========================================================= */
+html, body { max-width:100%; }
+body.erv-portal-body { overflow-x:hidden; }
+.erv-portal-content,
+.erv-panel,
+.erv-kpi,
+.erv-session-card,
+.erv-form-grid > *,
+.erv-dashboard-grid > *,
+.erv-page-heading > * { min-width:0; }
+.erv-portal-body img,
+.erv-portal-body svg { max-width:100%; }
+.erv-portal-body input,
+.erv-portal-body select,
+.erv-portal-body textarea { max-width:100%; }
+.erv-table-wrap { max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.erv-table { width:100%; }
+
+@media (max-width: 1180px) {
+    .erv-portal-sidebar { width:270px; }
+    .erv-portal-main { margin-left:270px; }
+    .erv-portal-content { padding:30px 26px 48px; }
+    .erv-kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .erv-dashboard-grid,
+    .erv-attendance-layout,
+    .erv-attendance-layout.member-view,
+    .erv-lineup-layout,
+    .erv-matchprep-grid { grid-template-columns:1fr; }
+
+    .erv-session-access { grid-template-columns:132px minmax(0,1fr); }
+    .erv-session-access .erv-session-actions { grid-column:1/-1; justify-content:flex-start; }
+    .erv-qr-block { display:block; }
+
+    .erv-member-filter { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .erv-member-filter label:first-child { grid-column:span 2; }
+}
+
+@media (max-width: 940px) {
+    .erv-portal-sidebar {
+        width:min(86vw,300px);
+        transform:translateX(-105%);
+        transition:transform .25s ease;
+        z-index:8000;
+        box-shadow:24px 0 54px rgba(0,0,0,.28);
+    }
+    .erv-portal-sidebar.open { transform:translateX(0); }
+    .erv-portal-main { margin-left:0; }
+    .erv-portal-menu { display:inline-flex; align-items:center; justify-content:center; }
+    .erv-portal-overlay.open { display:block; position:fixed; inset:0; z-index:7000; background:rgba(7,10,15,.56); backdrop-filter:blur(2px); }
+    .erv-portal-content { padding:26px 20px 42px; }
+    .erv-dashboard-grid,
+    .erv-focus-grid,
+    .erv-profile-grid { grid-template-columns:1fr; }
+    .erv-player-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .erv-competition-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+
+    /* Preserve data tables without breaking the page width. */
+    .erv-table { min-width:700px; }
+    .erv-members-table { min-width:980px; }
+}
+
+@media (max-width: 720px) {
+    .erv-portal-topbar { height:66px; padding:0 13px; }
+    .erv-topbar-context { display:none; }
+    .erv-user-chip { margin-left:auto; }
+    .erv-user-chip span:last-child { display:none; }
+    .erv-user-avatar { width:36px; height:36px; }
+
+    .erv-portal-content { padding:20px 14px 34px; }
+    .erv-page-heading { margin-bottom:20px; align-items:flex-start; flex-direction:column; gap:10px; }
+    .erv-page-heading h1 { font-size:clamp(1.85rem,8vw,2.25rem); line-height:1.02; }
+    .erv-page-heading p { font-size:.82rem; line-height:1.6; }
+    .erv-account-state { display:none; }
+
+    .erv-kpi-grid,
+    .erv-quick-grid,
+    .erv-action-grid,
+    .erv-focus-grid,
+    .erv-timeline-grid,
+    .erv-competition-grid,
+    .erv-player-grid,
+    .erv-football-record-grid { grid-template-columns:1fr; }
+    .erv-kpi { min-height:130px; padding:17px; }
+    .erv-kpi strong { font-size:2.15rem; }
+    .erv-panel-header { padding:16px; align-items:flex-start; flex-wrap:wrap; gap:10px; }
+    .erv-quick-grid { padding:12px; }
+    .erv-quick { min-height:auto; }
+
+    .erv-form-grid,
+    .erv-attendance-form .erv-form-grid,
+    .erv-review-form,
+    .erv-review-form.reject-form,
+    .erv-member-filter,
+    .erv-availability-form { grid-template-columns:1fr; }
+    .erv-form-grid label.wide,
+    .erv-member-filter label:first-child,
+    .erv-availability-form button { grid-column:auto; }
+    .erv-form-grid input,
+    .erv-form-grid select,
+    .erv-attendance-form input,
+    .erv-attendance-form select,
+    .erv-attendance-form textarea,
+    .erv-member-filter input,
+    .erv-member-filter select { min-height:44px; font-size:16px; }
+
+    .erv-primary-button,
+    .erv-secondary-button,
+    .erv-action-button,
+    .erv-outline-button { min-height:44px; }
+    .erv-member-filter-actions,
+    .erv-member-profile-actions,
+    .erv-squad-actions,
+    .erv-lineup-savebar { align-items:stretch; flex-direction:column; }
+    .erv-member-filter-actions > *,
+    .erv-member-profile-actions > *,
+    .erv-member-profile-actions form,
+    .erv-member-profile-actions button { width:100%; justify-content:center; }
+
+    .erv-session-access,
+    .erv-session-access.compact { grid-template-columns:1fr; }
+    .erv-session-access .erv-session-actions { grid-column:auto; justify-content:flex-start; }
+    .erv-qr-block { justify-self:start; }
+    .erv-qr-canvas { width:132px; height:132px; }
+    .erv-session-main { grid-template-columns:52px minmax(0,1fr); }
+    .erv-session-main > .erv-status { grid-column:2; justify-self:start; }
+    .erv-session-stats { grid-template-columns:1fr 1fr; }
+
+    .erv-list-item,
+    .erv-timeline-list > article,
+    .erv-fixture-feed > article,
+    .erv-tournament-list > article { grid-template-columns:52px minmax(0,1fr); align-items:start; }
+    .erv-list-item > .erv-status,
+    .erv-timeline-list > article > .erv-status,
+    .erv-fixture-feed > article > .erv-status,
+    .erv-tournament-list > article > div:last-child { grid-column:2; justify-self:start; }
+
+    .erv-report-filter-advanced label,
+    .erv-report-filter-advanced .erv-report-search { width:100%; min-width:0; }
+    .erv-live-register-meta { width:100%; justify-content:flex-start; }
+
+    .erv-table th,
+    .erv-table td { white-space:nowrap; }
+    .erv-table-wrap::after { content:"Swipe table sideways to see more"; display:block; padding:8px 12px; color:#7b8490; background:#fafbfc; font-size:.62rem; }
+}
+
+@media (max-width: 480px) {
+    .erv-portal-content { padding:16px 10px 28px; }
+    .erv-portal-sidebar { width:min(90vw,292px); }
+    .erv-portal-brand { padding-inline:16px; }
+    .erv-portal-nav { padding-inline:10px; }
+    .erv-page-heading h1 { font-size:1.78rem; }
+    .erv-panel,
+    .erv-kpi,
+    .erv-session-card,
+    .erv-focus-card,
+    .erv-action-card { border-radius:10px; }
+    .erv-session-stats { grid-template-columns:1fr; }
+    .erv-session-stats span { border-right:0!important; border-bottom:1px solid #eee; }
+    .erv-session-stats span:last-child { border-bottom:0; }
+    .erv-pitch-row { grid-template-columns:1fr; }
+    .erv-player-card-actions { grid-template-columns:1fr; }
+    .erv-player-card-actions a + a { border-left:0; border-top:1px solid #e8e8e8; }
+    .erv-table { min-width:620px; }
+}

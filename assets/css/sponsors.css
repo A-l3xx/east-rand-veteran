@@ -1,0 +1,1052 @@
+/* =========================================================
+   EAST RAND VETERAN — PROFESSIONAL SPONSORS & PARTNERS
+========================================================= */
+
+.sponsors-shell {
+    width: min(92%, 1320px);
+    margin: 0 auto;
+}
+
+.sponsors-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--club-red, #e10600);
+    font-size: .7rem;
+    font-weight: 900;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.sponsors-kicker::before {
+    content: "";
+    width: 30px;
+    height: 3px;
+    border-radius: 999px;
+    background: currentColor;
+}
+
+.sponsors-kicker-dark {
+    color: var(--club-red, #e10600);
+}
+
+.sponsors-kicker-light {
+    color: #ff4a45;
+}
+
+.sponsors-button {
+    min-height: 50px;
+    padding: 0 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: .7rem;
+    font-weight: 900;
+    letter-spacing: .055em;
+    text-transform: uppercase;
+    transition: transform .22s ease, background .22s ease, color .22s ease, border-color .22s ease;
+}
+
+.sponsors-button:hover {
+    transform: translateY(-2px);
+}
+
+.sponsors-button-primary {
+    border: 1px solid var(--club-red, #e10600);
+    color: #fff;
+    background: var(--club-red, #e10600);
+}
+
+.sponsors-button-primary:hover {
+    border-color: var(--club-red-dark, #b90400);
+    background: var(--club-red-dark, #b90400);
+}
+
+.sponsors-button-ghost {
+    border: 1px solid rgba(255,255,255,.28);
+    color: #fff;
+    background: rgba(255,255,255,.06);
+}
+
+.sponsors-button-ghost:hover {
+    border-color: rgba(255,255,255,.6);
+    background: rgba(255,255,255,.12);
+}
+
+.sponsors-button-dark {
+    color: #fff;
+    background: #111114;
+}
+
+.sponsors-button-dark:hover {
+    background: #000;
+}
+
+.sponsors-section-heading {
+    max-width: 760px;
+    margin-bottom: 44px;
+}
+
+.sponsors-section-heading h2 {
+    margin: 12px 0 14px;
+    color: #111114;
+    font-size: clamp(2.35rem, 4.5vw, 4.4rem);
+    font-weight: 950;
+    line-height: .96;
+    letter-spacing: -.055em;
+    text-transform: uppercase;
+}
+
+.sponsors-section-heading p {
+    max-width: 700px;
+    margin: 0;
+    color: #707077;
+    font-size: .94rem;
+    line-height: 1.8;
+}
+
+.sponsors-section-heading-split {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 520px);
+    align-items: end;
+    gap: 64px;
+}
+
+.sponsors-section-heading-split > p {
+    padding-bottom: 8px;
+}
+
+/* HERO */
+
+.sponsors-hero {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: url("../images/hero-stadium.png") center 48% / cover no-repeat;
+}
+
+.sponsors-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(6,6,8,.98) 0%, rgba(6,6,8,.90) 42%, rgba(6,6,8,.53) 72%, rgba(6,6,8,.24) 100%),
+        linear-gradient(0deg, rgba(8,8,10,.52), transparent 48%);
+}
+
+.sponsors-hero-inner {
+    position: relative;
+    z-index: 2;
+    padding: 72px 0 78px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    align-items: end;
+    gap: 56px;
+}
+
+.sponsors-hero-copy {
+    max-width: 790px;
+}
+
+.sponsors-hero-copy h1 {
+    margin: 18px 0 24px;
+    color: #fff;
+    font-size: clamp(4rem, 8vw, 7.2rem);
+    font-weight: 950;
+    line-height: .82;
+    letter-spacing: -.065em;
+    text-transform: uppercase;
+}
+
+.sponsors-hero-copy h1 span {
+    color: var(--club-red, #e10600);
+}
+
+.sponsors-hero-copy > p {
+    max-width: 650px;
+    margin: 0;
+    color: rgba(255,255,255,.76);
+    font-size: 1.03rem;
+    line-height: 1.8;
+}
+
+.sponsors-hero-actions {
+    margin-top: 34px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.sponsors-hero-card {
+    min-height: 220px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 18px;
+    color: #fff;
+    background: rgba(10,10,12,.70);
+    box-shadow: 0 24px 60px rgba(0,0,0,.24);
+    backdrop-filter: blur(12px);
+}
+
+.sponsors-hero-card-label {
+    margin-bottom: auto;
+    color: #ff5a55;
+    font-size: .65rem;
+    font-weight: 900;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.sponsors-hero-card strong {
+    color: #fff;
+    font-size: 2.25rem;
+    font-weight: 950;
+    line-height: 1;
+    letter-spacing: -.045em;
+    text-transform: uppercase;
+}
+
+.sponsors-hero-card-meta {
+    margin-top: 24px;
+    padding-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    border-top: 1px solid rgba(255,255,255,.13);
+}
+
+.sponsors-hero-card-meta span {
+    color: rgba(255,255,255,.58);
+    font-size: .62rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+/* SNAPSHOT */
+
+.sponsors-snapshot {
+    position: relative;
+    z-index: 4;
+    margin-top: -1px;
+    background: #fff;
+    border-bottom: 1px solid #e8e8eb;
+}
+
+.sponsors-snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.sponsors-snapshot-grid article {
+    min-height: 128px;
+    padding: 28px 30px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    border-right: 1px solid #ececef;
+}
+
+.sponsors-snapshot-grid article:last-child {
+    border-right: 0;
+}
+
+.sponsors-snapshot-grid strong {
+    color: var(--club-red, #e10600);
+    font-size: 2.65rem;
+    font-weight: 950;
+    line-height: 1;
+    letter-spacing: -.055em;
+}
+
+.sponsors-snapshot-grid span {
+    max-width: 116px;
+    color: #2b2b30;
+    font-size: .67rem;
+    font-weight: 900;
+    line-height: 1.35;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+/* STORY */
+
+.sponsors-story-section {
+    padding: 92px 0;
+    background: #fff;
+}
+
+.sponsors-story-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(330px, .7fr);
+    align-items: stretch;
+    gap: 56px;
+}
+
+.sponsors-story-copy h2 {
+    max-width: 800px;
+    margin: 13px 0 26px;
+    color: #111114;
+    font-size: clamp(2.7rem, 5vw, 5rem);
+    font-weight: 950;
+    line-height: .94;
+    letter-spacing: -.06em;
+    text-transform: uppercase;
+}
+
+.sponsors-story-copy p {
+    max-width: 760px;
+    color: #707077;
+    font-size: .94rem;
+    line-height: 1.85;
+}
+
+.sponsors-story-copy .sponsors-lead {
+    color: #29292e;
+    font-size: 1.08rem;
+    font-weight: 650;
+}
+
+.sponsors-text-link {
+    margin-top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #111114;
+    font-size: .72rem;
+    font-weight: 900;
+    letter-spacing: .055em;
+    text-transform: uppercase;
+}
+
+.sponsors-text-link span {
+    color: var(--club-red, #e10600);
+    font-size: 1.2rem;
+    transition: transform .2s ease;
+}
+
+.sponsors-text-link:hover span {
+    transform: translateX(4px);
+}
+
+.sponsors-story-panel {
+    padding: 42px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 18px;
+    color: #fff;
+    background:
+        linear-gradient(160deg, rgba(225,6,0,.94), rgba(126,0,0,.98));
+    box-shadow: 0 24px 70px rgba(141,0,0,.18);
+}
+
+.sponsors-story-panel > span {
+    margin-bottom: auto;
+    color: rgba(255,255,255,.68);
+    font-size: .65rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.sponsors-story-panel h3 {
+    margin: 60px 0 12px;
+    color: #fff;
+    font-size: 2.25rem;
+    font-weight: 950;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.sponsors-story-panel p,
+.sponsors-story-panel small {
+    color: rgba(255,255,255,.78);
+}
+
+.sponsors-story-panel p {
+    margin: 0;
+    font-size: .86rem;
+}
+
+.sponsors-story-panel-rule {
+    height: 1px;
+    margin: 26px 0;
+    background: rgba(255,255,255,.22);
+}
+
+.sponsors-story-panel small {
+    font-size: .72rem;
+    line-height: 1.65;
+}
+
+/* PARTNER STATUS */
+
+.partner-status-section {
+    padding: 88px 0;
+    background: #f5f6f8;
+}
+
+.partner-open-card {
+    padding: 42px;
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 34px;
+    border: 1px solid #e1e2e6;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 20px 50px rgba(0,0,0,.06);
+}
+
+.partner-open-mark {
+    width: 112px;
+    height: 112px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e5e5e8;
+    border-radius: 50%;
+    color: var(--club-red, #e10600);
+    background: #fafafa;
+    font-size: 1.15rem;
+    font-weight: 950;
+    letter-spacing: .08em;
+}
+
+.partner-open-copy > span {
+    color: var(--club-red, #e10600);
+    font-size: .65rem;
+    font-weight: 900;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.partner-open-copy h3 {
+    margin: 7px 0 9px;
+    color: #151518;
+    font-size: clamp(1.4rem, 2.3vw, 2.15rem);
+    font-weight: 950;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.partner-open-copy p {
+    max-width: 760px;
+    margin: 0;
+    color: #707077;
+    font-size: .83rem;
+    line-height: 1.7;
+}
+
+.confirmed-sponsors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.confirmed-sponsor-card {
+    padding: 28px;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.confirmed-sponsor-logo {
+    height: 130px;
+    display: grid;
+    place-items: center;
+    border-bottom: 1px solid #e7e7ea;
+}
+
+.confirmed-sponsor-logo img {
+    max-width: 170px;
+    max-height: 80px;
+    object-fit: contain;
+}
+
+/* TIERS */
+
+.partnership-options-section {
+    padding: 96px 0;
+    color: #fff;
+    background: #0c0c0e;
+}
+
+.partnership-options-section .sponsors-section-heading h2 {
+    color: #fff;
+}
+
+.partnership-options-section .sponsors-section-heading p {
+    color: #aaaab0;
+}
+
+.partnership-tier-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.partnership-tier-card {
+    min-height: 430px;
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #2b2b2f;
+    border-radius: 18px;
+    background: #151518;
+}
+
+.partnership-tier-card.is-featured {
+    border-color: rgba(225,6,0,.85);
+    background:
+        linear-gradient(180deg, rgba(225,6,0,.13), transparent 46%),
+        #171719;
+    box-shadow: 0 24px 70px rgba(0,0,0,.28);
+}
+
+.partnership-tier-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.partnership-tier-topline > span {
+    color: #ff4a45;
+    font-size: 1.75rem;
+    font-weight: 950;
+}
+
+.partnership-tier-topline small {
+    color: #85858c;
+    font-size: .6rem;
+    font-weight: 850;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.partnership-tier-card h3 {
+    margin: 26px 0 13px;
+    color: #fff;
+    font-size: 1.55rem;
+    font-weight: 950;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.partnership-tier-card > p {
+    min-height: 100px;
+    margin: 0;
+    color: #a7a7ad;
+    font-size: .8rem;
+    line-height: 1.75;
+}
+
+.partnership-tier-card ul {
+    margin: 26px 0 30px;
+    display: grid;
+    gap: 0;
+}
+
+.partnership-tier-card li {
+    padding: 12px 0;
+    display: flex;
+    gap: 11px;
+    border-bottom: 1px solid #29292d;
+    color: #d3d3d6;
+    font-size: .73rem;
+    line-height: 1.55;
+}
+
+.partnership-tier-card li span {
+    color: #ff4a45;
+    font-weight: 950;
+}
+
+.partnership-tier-card > a {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: .68rem;
+    font-weight: 900;
+    letter-spacing: .055em;
+    text-transform: uppercase;
+}
+
+.partnership-tier-card > a span {
+    color: #ff4a45;
+    font-size: 1rem;
+}
+
+/* OPPORTUNITIES */
+
+.sponsor-opportunities-section {
+    padding: 92px 0;
+    background: #fff;
+}
+
+.sponsor-opportunities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.sponsor-opportunity-card {
+    min-height: 220px;
+    padding: 28px;
+    border: 1px solid #e5e5e8;
+    border-radius: 16px;
+    background: #fff;
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+
+.sponsor-opportunity-card:hover {
+    transform: translateY(-4px);
+    border-color: #d6d6da;
+    box-shadow: 0 20px 48px rgba(0,0,0,.08);
+}
+
+.sponsor-opportunity-code {
+    width: 50px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    color: #fff;
+    background: #121215;
+    font-size: .62rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+}
+
+.sponsor-opportunity-card h3 {
+    margin: 44px 0 11px;
+    color: #17171a;
+    font-size: 1.2rem;
+    font-weight: 950;
+    text-transform: uppercase;
+}
+
+.sponsor-opportunity-card p {
+    margin: 0;
+    color: #73737a;
+    font-size: .79rem;
+    line-height: 1.7;
+}
+
+/* VISIBILITY */
+
+.visibility-section {
+    padding: 92px 0;
+    color: #fff;
+    background: #111114;
+}
+
+.visibility-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, .75fr) minmax(0, 1.25fr);
+    gap: 76px;
+}
+
+.visibility-copy {
+    position: sticky;
+    top: 130px;
+    align-self: start;
+}
+
+.visibility-copy h2 {
+    margin: 14px 0 18px;
+    color: #fff;
+    font-size: clamp(2.6rem, 4.6vw, 4.5rem);
+    font-weight: 950;
+    line-height: .95;
+    letter-spacing: -.055em;
+    text-transform: uppercase;
+}
+
+.visibility-copy p {
+    max-width: 500px;
+    margin: 0 0 30px;
+    color: #aaaab1;
+    font-size: .88rem;
+    line-height: 1.8;
+}
+
+.visibility-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid #2d2d31;
+    border-left: 1px solid #2d2d31;
+}
+
+.visibility-grid article {
+    min-height: 220px;
+    padding: 28px;
+    border-right: 1px solid #2d2d31;
+    border-bottom: 1px solid #2d2d31;
+}
+
+.visibility-grid article > span {
+    color: #ff4a45;
+    font-size: .67rem;
+    font-weight: 900;
+}
+
+.visibility-grid h3 {
+    margin: 46px 0 10px;
+    color: #fff;
+    font-size: 1.12rem;
+    font-weight: 950;
+    text-transform: uppercase;
+}
+
+.visibility-grid p {
+    margin: 0;
+    color: #919198;
+    font-size: .76rem;
+    line-height: 1.7;
+}
+
+/* PROCESS */
+
+.partnership-process-section {
+    padding: 92px 0;
+    background: #f5f6f8;
+}
+
+.partnership-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.partnership-process-card {
+    min-height: 235px;
+    padding: 28px;
+    border-top: 4px solid #111114;
+    border-radius: 0 0 15px 15px;
+    background: #fff;
+}
+
+.partnership-process-card > span {
+    color: var(--club-red, #e10600);
+    font-size: .72rem;
+    font-weight: 950;
+}
+
+.partnership-process-card h3 {
+    margin: 58px 0 12px;
+    color: #17171a;
+    font-size: 1.05rem;
+    font-weight: 950;
+    text-transform: uppercase;
+}
+
+.partnership-process-card p {
+    margin: 0;
+    color: #73737a;
+    font-size: .76rem;
+    line-height: 1.7;
+}
+
+/* FINAL CTA */
+
+.sponsor-final-cta {
+    position: relative;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: url("../images/veteran-team.png") center / cover no-repeat;
+}
+
+.sponsor-final-cta-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(6,6,8,.97) 0%, rgba(6,6,8,.90) 52%, rgba(6,6,8,.66) 100%);
+}
+
+.sponsor-final-cta-inner {
+    position: relative;
+    z-index: 2;
+    padding: 84px 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 70px;
+}
+
+.sponsor-final-cta h2 {
+    max-width: 830px;
+    margin: 15px 0 18px;
+    color: #fff;
+    font-size: clamp(3rem, 5.5vw, 5.7rem);
+    font-weight: 950;
+    line-height: .9;
+    letter-spacing: -.06em;
+    text-transform: uppercase;
+}
+
+.sponsor-final-cta p {
+    max-width: 680px;
+    margin: 0;
+    color: rgba(255,255,255,.7);
+    font-size: .92rem;
+    line-height: 1.8;
+}
+
+.sponsor-final-cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 210px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .sponsors-hero-inner {
+        grid-template-columns: 1fr 300px;
+        gap: 44px;
+    }
+
+    .sponsors-story-grid,
+    .visibility-layout {
+        gap: 48px;
+    }
+
+    .partnership-process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partner-open-card {
+        grid-template-columns: 100px minmax(0, 1fr);
+    }
+
+    .partner-open-card > .sponsors-button {
+        grid-column: 2;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 900px) {
+    .sponsors-hero {
+        min-height: 610px;
+    }
+
+    .sponsors-hero-inner,
+    .sponsors-story-grid,
+    .visibility-layout,
+    .sponsor-final-cta-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .sponsors-hero-card {
+        width: min(100%, 440px);
+        min-height: 230px;
+    }
+
+    .sponsors-snapshot-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sponsors-snapshot-grid article:nth-child(2) {
+        border-right: 0;
+    }
+
+    .sponsors-snapshot-grid article:nth-child(-n+2) {
+        border-bottom: 1px solid #ececef;
+    }
+
+    .sponsors-section-heading-split {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .partnership-tier-grid,
+    .sponsor-opportunities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partnership-tier-card.is-featured {
+        grid-column: 1 / -1;
+        min-height: auto;
+    }
+
+    .partnership-tier-card > p {
+        min-height: 0;
+    }
+
+    .visibility-copy {
+        position: static;
+    }
+
+    .sponsor-final-cta-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 680px) {
+    .sponsors-story-section,
+    .partner-status-section,
+    .partnership-options-section,
+    .sponsor-opportunities-section,
+    .visibility-section,
+    .partnership-process-section {
+        padding: 82px 0;
+    }
+
+    .sponsors-hero-inner {
+        padding: 70px 0 80px;
+    }
+
+    .sponsors-hero-copy h1 {
+        font-size: clamp(3.5rem, 16vw, 5.3rem);
+    }
+
+    .sponsors-hero-actions,
+    .sponsor-final-cta-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sponsors-button {
+        width: 100%;
+    }
+
+    .sponsors-snapshot-grid,
+    .partnership-tier-grid,
+    .sponsor-opportunities-grid,
+    .visibility-grid,
+    .partnership-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sponsors-snapshot-grid article,
+    .sponsors-snapshot-grid article:nth-child(2) {
+        border-right: 0;
+        border-bottom: 1px solid #ececef;
+    }
+
+    .sponsors-snapshot-grid article:last-child {
+        border-bottom: 0;
+    }
+
+    .partner-open-card {
+        padding: 28px;
+        grid-template-columns: 1fr;
+    }
+
+    .partner-open-mark {
+        width: 86px;
+        height: 86px;
+    }
+
+    .partner-open-card > .sponsors-button {
+        grid-column: auto;
+    }
+
+    .partnership-tier-card.is-featured {
+        grid-column: auto;
+    }
+
+    .sponsors-story-panel {
+        padding: 32px;
+    }
+
+    .visibility-grid {
+        border-left: 0;
+    }
+
+    .visibility-grid article {
+        border-left: 1px solid #2d2d31;
+    }
+
+    .sponsor-final-cta {
+        min-height: 560px;
+    }
+}
+
+
+/* V62 — Sponsors & Partners refinement */
+.sponsors-hero {
+    background-position: 58% 52%;
+}
+.sponsors-hero-overlay {
+    background:
+        linear-gradient(90deg, rgba(4,5,7,.97) 0%, rgba(4,5,7,.88) 43%, rgba(4,5,7,.50) 72%, rgba(4,5,7,.22) 100%),
+        linear-gradient(0deg, rgba(4,5,7,.55), transparent 52%);
+}
+.sponsors-hero-card {
+    border-radius: 14px;
+    background: rgba(12,14,18,.82);
+}
+.sponsors-snapshot-grid article { min-height: 108px; }
+.sponsors-story-panel {
+    border-radius: 14px;
+    background: #d71920;
+    box-shadow: none;
+}
+.partner-open-card,
+.confirmed-sponsor-card,
+.partnership-tier-card,
+.sponsor-opportunity-card,
+.partnership-process-card { border-radius: 12px; }
+.confirmed-sponsor-card {
+    border: 1px solid #e3e5e8;
+    box-shadow: 0 12px 30px rgba(17,19,24,.05);
+}
+.confirmed-sponsor-card h3 {
+    margin: 8px 0 0;
+    color: #111318;
+    font-size: 1.1rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.confirmed-sponsor-card > div:last-child > span {
+    color: #d71920;
+    font-size: .64rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.partnership-tier-card.is-featured {
+    border-color: #d71920;
+    box-shadow: 0 18px 48px rgba(0,0,0,.18);
+}
+.sponsor-opportunity-card:hover { border-color: #d71920; }
+.sponsor-final-cta { background-position: center 42%; }
+@media (max-width: 900px) {
+    .sponsors-hero-inner { gap: 28px; }
+}
+
+
+/* V63 — dark-section contrast guard
+   These sections intentionally use dark surfaces, so headings must remain white
+   regardless of future shared-theme defaults. */
+body.site-body .partnership-options-section h2,
+body.site-body .partnership-options-section h3,
+body.site-body .visibility-section h2,
+body.site-body .visibility-section h3,
+body.site-body .sponsor-final-cta h2 {
+    color: #ffffff;
+}
+
+body.site-body .partnership-tier-card > p,
+body.site-body .partnership-tier-card li {
+    color: #d7d7db;
+}
+
+body.site-body .visibility-copy p,
+body.site-body .visibility-grid p {
+    color: #b5b5bc;
+}

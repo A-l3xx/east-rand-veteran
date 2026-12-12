@@ -1,0 +1,644 @@
+/* =========================================
+   About page
+========================================= */
+
+.section-container {
+    width: min(92%, 1240px);
+    margin-inline: auto;
+}
+
+.section-eyebrow {
+    display: block;
+    margin-bottom: 7px;
+    color: #df0000;
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.section-red-line {
+    width: 55px;
+    height: 4px;
+    margin: 17px 0 25px;
+    background: #df0000;
+}
+
+.centered-line {
+    margin-inline: auto;
+}
+
+.centered-section-heading {
+    margin-bottom: 42px;
+    text-align: center;
+}
+
+.centered-section-heading h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+/* About hero */
+
+.page-hero {
+    position: relative;
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.about-page-hero {
+    background:
+        url("../images/hero-stadium.png")
+        center 48% / cover no-repeat;
+}
+
+.page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.94) 0%,
+            rgba(0, 0, 0, 0.65) 55%,
+            rgba(120, 0, 0, 0.25) 100%
+        );
+}
+
+.page-hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(92%, 1240px);
+    margin-inline: auto;
+    padding: 10px 0 10px 30px;
+    border-left: 6px solid #df0000;
+}
+
+.page-hero-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.page-hero-content h1 {
+    max-width: 900px;
+    margin: 0;
+    font-size: clamp(3rem, 6vw, 5.3rem);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 0.95;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+.page-hero-content > p {
+    margin: 18px 0 0;
+    color: #e4e4e4;
+    font-size: 1.05rem;
+}
+
+.page-breadcrumb {
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.page-breadcrumb a {
+    color: #ffffff;
+}
+
+.page-breadcrumb a:hover {
+    color: #df0000;
+}
+
+/* Introduction */
+
+.about-introduction {
+    padding-top: 85px;
+    padding-bottom: 90px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(400px, 0.9fr);
+    align-items: center;
+    gap: 70px;
+}
+
+.about-introduction-content h2 {
+    margin: 0;
+    color: #111111;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 900;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.about-introduction-content p {
+    margin: 0 0 17px;
+    color: #5e5e5e;
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+.about-introduction-content .about-lead {
+    color: #1d1d1d;
+    font-size: 1.08rem;
+    font-weight: 700;
+}
+
+.about-primary-button {
+    margin-top: 10px;
+    padding: 15px 27px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background: #df0000;
+    font-size: 0.76rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.about-primary-button:hover {
+    color: #ffffff;
+    background: #ac0000;
+}
+
+.about-introduction-image {
+    position: relative;
+    min-width: 0;
+}
+
+.about-introduction-image img {
+    width: 100%;
+    height: 430px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-image-badge {
+    position: absolute;
+    right: -20px;
+    bottom: -25px;
+    min-width: 205px;
+    padding: 22px 25px;
+    color: #ffffff;
+    background: #df0000;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.about-image-badge strong {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.about-image-badge span {
+    font-size: 0.76rem;
+}
+
+/* Statistics */
+
+.about-statistics {
+    color: #ffffff;
+    background: #0a0a0a;
+}
+
+.about-statistics-container {
+    width: min(92%, 1240px);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.about-stat-card {
+    min-height: 145px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #333333;
+    text-align: center;
+}
+
+.about-stat-card:last-child {
+    border-right: 0;
+}
+
+.about-stat-card strong {
+    color: #df0000;
+    font-size: 2.8rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.about-stat-card span {
+    margin-top: 10px;
+    font-size: 0.74rem;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Purpose */
+
+.club-purpose-section {
+    padding: 90px 0;
+    background: #f4f4f4;
+}
+
+.club-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.purpose-card {
+    min-height: 310px;
+    padding: 38px 32px;
+    background: #ffffff;
+    border-bottom: 4px solid #df0000;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+}
+
+.featured-purpose-card {
+    color: #ffffff;
+    background: #df0000;
+    border-bottom-color: #111111;
+}
+
+.purpose-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    display: grid;
+    place-items: center;
+    background: #fff0f0;
+    border-radius: 50%;
+    font-size: 1.8rem;
+}
+
+.featured-purpose-card .purpose-icon {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.purpose-card h3 {
+    margin: 0 0 14px;
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.purpose-card p {
+    margin: 0;
+    color: #666666;
+    font-size: 0.87rem;
+    line-height: 1.75;
+}
+
+.featured-purpose-card p {
+    color: #ffffff;
+}
+
+/* Values */
+
+.club-values-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.club-values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.club-value-card {
+    position: relative;
+    min-height: 210px;
+    padding: 34px 26px;
+    overflow: hidden;
+    background: #101010;
+}
+
+.club-value-card > span {
+    position: absolute;
+    top: -18px;
+    right: 8px;
+    color: rgba(255, 255, 255, 0.07);
+    font-size: 5.5rem;
+    font-weight: 900;
+}
+
+.club-value-card h3 {
+    position: relative;
+    margin: 0 0 14px;
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.club-value-card h3::after {
+    content: "";
+    width: 36px;
+    height: 3px;
+    margin-top: 11px;
+    display: block;
+    background: #df0000;
+}
+
+.club-value-card p {
+    position: relative;
+    margin: 0;
+    color: #c9c9c9;
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+/* Executives */
+
+.executives-section {
+    padding: 90px 0;
+    background: #f3f3f3;
+}
+
+.executives-heading {
+    margin-bottom: 45px;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: end;
+    gap: 55px;
+}
+
+.executives-heading h2 {
+    margin: 0;
+    font-size: clamp(2.2rem, 4vw, 3.3rem);
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.executives-heading > p {
+    margin: 0;
+    color: #646464;
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.executives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.executive-card {
+    overflow: hidden;
+    background: #ffffff;
+    border-bottom: 4px solid #df0000;
+    box-shadow: 0 9px 25px rgba(0, 0, 0, 0.08);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.executive-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 17px 34px rgba(0, 0, 0, 0.14);
+}
+
+.executive-image {
+    position: relative;
+    height: 305px;
+    overflow: hidden;
+    background: #dddddd;
+}
+
+.executive-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.executive-position-number {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 58px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    color: #ffffff;
+    background: #df0000;
+    font-weight: 900;
+}
+
+.executive-information {
+    min-height: 185px;
+    padding: 25px;
+}
+
+.executive-role {
+    display: block;
+    margin-bottom: 6px;
+    color: #df0000;
+    font-size: 0.68rem;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.executive-information h3 {
+    margin: 0 0 11px;
+    color: #111111;
+    font-size: 1.17rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.executive-information p {
+    margin: 0;
+    color: #686868;
+    font-size: 0.8rem;
+    line-height: 1.68;
+}
+
+/* Bottom call to action */
+
+.about-join-cta {
+    position: relative;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        url("../images/youth-team.png")
+        center / cover no-repeat;
+}
+
+.about-join-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.84);
+}
+
+.about-join-content {
+    position: relative;
+    z-index: 2;
+    width: min(92%, 780px);
+    color: #ffffff;
+    text-align: center;
+}
+
+.about-join-content > span {
+    color: #df0000;
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-join-content h2 {
+    margin: 9px 0 15px;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.about-join-content p {
+    max-width: 650px;
+    margin: 0 auto 26px;
+    color: #dddddd;
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+.about-join-content a {
+    padding: 15px 29px;
+    display: inline-flex;
+    color: #ffffff;
+    background: #df0000;
+    font-size: 0.77rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.about-join-content a:hover {
+    color: #ffffff;
+    background: #ac0000;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .about-introduction {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-introduction-image {
+        max-width: 760px;
+    }
+
+    .club-purpose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .purpose-card {
+        min-height: auto;
+    }
+
+    .club-values-grid,
+    .executives-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .page-hero {
+        min-height: 320px;
+    }
+
+    .page-hero-content {
+        padding-left: 20px;
+    }
+
+    .page-hero-content h1 {
+        letter-spacing: -1px;
+    }
+
+    .about-introduction {
+        padding-top: 60px;
+        padding-bottom: 75px;
+    }
+
+    .about-introduction-image img {
+        height: 330px;
+    }
+
+    .about-image-badge {
+        right: 0;
+    }
+
+    .about-statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-stat-card:nth-child(2) {
+        border-right: 0;
+    }
+
+    .about-stat-card:nth-child(-n + 2) {
+        border-bottom: 1px solid #333333;
+    }
+
+    .club-values-grid,
+    .executives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .executives-heading {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .executive-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 450px) {
+    .about-statistics-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stat-card {
+        border-right: 0;
+        border-bottom: 1px solid #333333;
+    }
+
+    .about-stat-card:last-child {
+        border-bottom: 0;
+    }
+
+    .executive-image {
+        height: 300px;
+    }
+}

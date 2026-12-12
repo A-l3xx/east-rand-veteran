@@ -1,0 +1,302 @@
+/* =========================================================
+   EAST RAND VETERAN — FINAL RESPONSIVE PUBLIC LAYER (V67)
+   Loaded last. This is the single shared responsive source of truth
+   for the public website; page CSS keeps only page-specific behavior.
+========================================================= */
+
+html, body { max-width: 100%; }
+body.site-body { overflow-x: hidden; }
+body.site-body img,
+body.site-body svg,
+body.site-body video { max-width: 100%; }
+body.site-body img { height: auto; }
+body.site-body input,
+body.site-body select,
+body.site-body textarea,
+body.site-body button { max-width: 100%; }
+
+/* Prevent long labels, URLs and names from forcing horizontal scroll. */
+body.site-body h1,
+body.site-body h2,
+body.site-body h3,
+body.site-body p,
+body.site-body a,
+body.site-body td,
+body.site-body th { overflow-wrap: anywhere; }
+
+/* Shared scroll containers. */
+body.site-body .table-wrap,
+body.site-body .fixture-panel,
+body.site-body .results-table-wrap,
+body.site-body .standings-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+@media (max-width: 1240px) {
+    .site-header { height: 78px; }
+    .site-header .header-container { width: min(94%, 1180px); gap: 14px; }
+    .site-header .club-logo { min-width: 0; }
+    .site-header .club-logo img { width: 48px; height: 48px; }
+    .site-header .club-wordmark strong { font-size: .76rem; }
+    .site-header .club-wordmark small { font-size: .53rem; }
+    .site-header .main-navigation { gap: 10px; }
+    .site-header .main-navigation > a { font-size: .63rem; }
+    .site-header .header-login-button,
+    .site-header .header-join-button { padding-inline: 13px; }
+
+    .home-hero-content,
+    .section-container,
+    .home-section-container,
+    .match-centre-shell,
+    .competition-shell,
+    .media-shell,
+    .sponsors-shell,
+    .contact-shell,
+    .teams-container { width: min(92%, 1120px); }
+}
+
+@media (max-width: 1120px) {
+    body.mobile-menu-open { overflow: hidden; }
+
+    .site-header .header-actions { margin-left: auto; }
+    .site-header .header-login-button { display: none; }
+    .site-header .header-toggle { display: flex; flex: 0 0 44px; align-items: center; justify-content: center; flex-direction: column; margin-left: 2px; }
+
+    .site-header .main-navigation {
+        position: fixed;
+        top: 78px;
+        right: 0;
+        z-index: 5100;
+        width: min(88vw, 380px);
+        height: calc(100dvh - 78px);
+        margin: 0;
+        padding: 18px 18px 34px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 4px;
+        overflow-y: auto;
+        visibility: hidden;
+        opacity: 0;
+        color: var(--erv-ink);
+        background: #fff;
+        box-shadow: -24px 0 60px rgba(17,19,24,.18);
+        transform: translateX(104%);
+        transition: transform .26s ease, opacity .26s ease, visibility .26s ease;
+    }
+    .site-header .main-navigation.active { visibility: visible; opacity: 1; transform: translateX(0); }
+    .site-header .main-navigation > a {
+        width: 100%;
+        min-height: 48px;
+        padding: 0 13px;
+        display: flex;
+        align-items: center;
+        border: 0;
+        border-radius: 9px;
+        color: #343b45;
+        font-size: .74rem;
+    }
+    .site-header .main-navigation > a:hover,
+    .site-header .main-navigation > a.active { color: var(--erv-red); background: var(--erv-red-050); }
+    .site-header .main-navigation > a.active::after { display: none; }
+    .header-menu-overlay.active { visibility: visible; opacity: 1; }
+
+    .home-hero { min-height: 620px; }
+    .home-hero-content { grid-template-columns: 1fr; gap: 30px; padding: 72px 0 96px; }
+    .hero-club-card { width: min(100%, 430px); }
+    .match-overview { grid-template-columns: 1fr 1fr; }
+    .overview-featured { grid-column: 1 / -1; border-right: 0; border-bottom: 1px solid var(--erv-line); }
+    .fixtures-layout { grid-template-columns: 1fr; gap: 34px; }
+    .fixtures-copy { position: static; max-width: 660px; }
+
+    /* Common two-column editorial sections collapse before tablet portrait. */
+    .about-introduction,
+    .competition-intro,
+    .featured-competition,
+    .contact-intro,
+    .sponsors-intro,
+    .media-feature-story { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+    .section-container,
+    .home-section-container,
+    .match-centre-shell,
+    .competition-shell,
+    .media-shell,
+    .sponsors-shell,
+    .contact-shell,
+    .teams-container { width: min(92%, 820px); }
+
+    .page-hero,
+    .about-page-hero,
+    .teams-page-hero,
+    .match-centre-hero,
+    .competition-hero,
+    .media-hero,
+    .contact-hero,
+    .sponsors-hero { min-height: 400px; }
+
+    .page-hero-content h1,
+    .teams-hero-content h1,
+    .match-centre-hero h1,
+    .competition-hero h1,
+    .media-hero h1,
+    .contact-hero h1,
+    .sponsors-hero h1 { font-size: clamp(2.8rem, 10vw, 4.6rem); line-height: .92; }
+
+    .home-section { padding: 76px 0; }
+    .home-section-heading { grid-template-columns: 1fr; gap: 16px; }
+    .home-section-heading > p { max-width: 640px; }
+    .homepage-team-grid { grid-template-columns: 1fr; }
+    .team-card-image { height: min(42vw, 340px); }
+    .home-cta-container { grid-template-columns: 1fr; gap: 28px; padding: 64px 0; }
+    .homepage-shortcuts { grid-template-columns: repeat(2, minmax(0,1fr)); }
+
+    .fixture-panel { overflow-x: auto; }
+    .fixture-row { min-width: 720px; }
+
+    .club-footer-main { grid-template-columns: 1fr 1fr; gap: 36px; }
+    .footer-club-info { grid-column: 1 / -1; }
+
+    /* Page-level card grids */
+    .club-purpose-grid,
+    .club-values-grid,
+    .executives-grid,
+    .sponsors-tier-grid,
+    .sponsors-opportunity-grid,
+    .media-grid,
+    .video-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+
+@media (max-width: 700px) {
+    .site-header { height: 72px; }
+    .site-header .header-container { width: min(92%, 640px); }
+    .site-header .club-logo { gap: 9px; }
+    .site-header .club-logo img { width: 44px; height: 44px; }
+    .site-header .club-wordmark strong { font-size: .68rem; }
+    .site-header .club-wordmark small { margin-top: 4px; font-size: .48rem; letter-spacing: .09em; }
+    .site-header .header-join-button { min-width: 0; min-height: 40px; padding-inline: 12px; font-size: .61rem; }
+    .site-header .main-navigation { top: 72px; height: calc(100dvh - 72px); }
+
+    .home-hero { min-height: 560px; }
+    .home-hero-content { padding: 58px 0 80px; gap: 24px; }
+    .hero-kicker { font-size: .64rem; }
+    .home-hero h1 { margin: 15px 0 20px; max-width: 100%; font-size: clamp(3.3rem, 16vw, 5.2rem); line-height: .82; }
+    .home-hero .hero-lead { font-size: .94rem; line-height: 1.7; }
+    .hero-actions { width: 100%; align-items: stretch; flex-direction: column; }
+    .hero-button { width: 100%; min-height: 48px; }
+    .hero-club-card { grid-template-columns: 58px 1fr; padding: 15px; }
+    .hero-club-card img { width: 58px; height: 58px; }
+
+    .match-overview { grid-template-columns: 1fr; margin-top: -38px; }
+    .overview-featured { grid-column: auto; }
+    .overview-item,
+    .overview-featured { min-height: 165px; padding: 22px; border-right: 0; border-bottom: 1px solid var(--erv-line); }
+    .overview-item:last-child { border-bottom: 0; }
+
+    .home-section { padding: 64px 0; }
+    .home-section-heading h2,
+    .fixtures-copy h2,
+    .home-cta h2 { font-size: clamp(2.2rem, 10vw, 3rem); }
+    .team-card-image { height: 250px; }
+    .homepage-team-content { grid-template-columns: 40px 1fr; padding: 20px; }
+    .homepage-shortcuts { grid-template-columns: 1fr; }
+    .shortcut-item { min-height: 200px; }
+
+    .page-hero,
+    .about-page-hero,
+    .teams-page-hero,
+    .match-centre-hero,
+    .competition-hero,
+    .media-hero,
+    .contact-hero,
+    .sponsors-hero { min-height: 330px; }
+    .page-hero-content,
+    .teams-hero-content { padding-left: 0; border-left: 0; }
+    .page-hero-content h1,
+    .teams-hero-content h1,
+    .match-centre-hero h1,
+    .competition-hero h1,
+    .media-hero h1,
+    .contact-hero h1,
+    .sponsors-hero h1 { font-size: clamp(2.45rem, 13vw, 3.7rem); letter-spacing: -.045em; }
+    .page-hero-content > p,
+    .teams-hero-content > p,
+    .match-centre-hero p,
+    .competition-hero p,
+    .media-hero p,
+    .contact-hero p,
+    .sponsors-hero p { font-size: .92rem; line-height: 1.65; }
+
+    .club-purpose-grid,
+    .club-values-grid,
+    .executives-grid,
+    .sponsors-tier-grid,
+    .sponsors-opportunity-grid,
+    .media-grid,
+    .video-grid { grid-template-columns: 1fr; }
+
+    .club-footer-main { grid-template-columns: 1fr; gap: 30px; padding: 48px 0 38px; }
+    .footer-club-info,
+    .footer-join { grid-column: auto; }
+    .footer-bottom-container { flex-direction: column; align-items: flex-start; gap: 5px; }
+
+    /* Forms and action groups should not squeeze side-by-side on phones. */
+    body.site-body form .form-grid,
+    body.site-body .contact-form-grid,
+    body.site-body .sponsors-form-grid { grid-template-columns: 1fr; }
+    body.site-body .button-row,
+    body.site-body .contact-actions,
+    body.site-body .sponsors-actions { width: 100%; align-items: stretch; flex-direction: column; }
+    body.site-body .button-row > *,
+    body.site-body .contact-actions > *,
+    body.site-body .sponsors-actions > * { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+    .site-header .club-wordmark small { display: none; }
+    .site-header .header-join-button { display: none; }
+    .site-header .header-toggle { margin-left: auto; }
+
+    .section-container,
+    .home-section-container,
+    .match-centre-shell,
+    .competition-shell,
+    .media-shell,
+    .sponsors-shell,
+    .contact-shell,
+    .teams-container,
+    .home-hero-content { width: min(90%, 430px); }
+
+    .home-hero { min-height: 520px; }
+    .home-hero-content { padding: 46px 0 66px; }
+    .home-hero h1 { font-size: clamp(3rem, 17vw, 4.25rem); }
+    .hero-kicker { letter-spacing: .1em; }
+    .hero-kicker::before { width: 24px; }
+
+    .page-hero,
+    .about-page-hero,
+    .teams-page-hero,
+    .match-centre-hero,
+    .competition-hero,
+    .media-hero,
+    .contact-hero,
+    .sponsors-hero { min-height: 300px; }
+    .page-hero-content h1,
+    .teams-hero-content h1,
+    .match-centre-hero h1,
+    .competition-hero h1,
+    .media-hero h1,
+    .contact-hero h1,
+    .sponsors-hero h1 { font-size: clamp(2.25rem, 13vw, 3.15rem); }
+
+    .home-section { padding: 56px 0; }
+    .team-card-image { height: 220px; }
+    .overview-item,
+    .overview-featured { padding: 19px; }
+
+    /* Keep touch targets comfortable. */
+    body.site-body button,
+    body.site-body input,
+    body.site-body select { min-height: 44px; }
+}

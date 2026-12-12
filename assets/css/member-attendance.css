@@ -1,0 +1,1548 @@
+/* =========================================================
+   EAST RAND VETERAN
+   MEMBER ATTENDANCE PAGE
+========================================================= */
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.attendance-page {
+    padding-bottom: 70px;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.attendance-hero {
+    padding:
+        30px
+        32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            110deg,
+            #111111,
+            #1a1a1a
+        );
+
+    border-left:
+        5px solid
+        #d52b1e;
+}
+
+
+.attendance-hero > div:first-child {
+    max-width: 700px;
+}
+
+
+.attendance-hero > div:first-child > span {
+    color: #d52b1e;
+
+    font-size: 0.58rem;
+    font-weight: 900;
+
+    letter-spacing: 0.8px;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-hero h2 {
+    margin:
+        6px
+        0
+        10px;
+
+    color: #ffffff;
+
+    font-size: 1.85rem;
+
+    font-style: italic;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-hero p {
+    margin: 0;
+
+    color: #b6b6b6;
+
+    font-size: 0.72rem;
+
+    line-height: 1.75;
+}
+
+
+.attendance-member-id {
+    min-width: 150px;
+
+    padding:
+        15px
+        18px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.06
+        );
+}
+
+
+.attendance-member-id small,
+.attendance-member-id strong {
+    display: block;
+}
+
+
+.attendance-member-id small {
+    color: #999999;
+
+    font-size: 0.53rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-member-id strong {
+    margin-top: 4px;
+
+    color: #ffffff;
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================================================
+   SUMMARY
+========================================================= */
+
+.attendance-summary {
+    margin-top: 20px;
+
+    display: grid;
+
+    grid-template-columns:
+        1.75fr
+        repeat(
+            4,
+            minmax(
+                110px,
+                0.7fr
+            )
+        );
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   MAIN ATTENDANCE STAT
+========================================================= */
+
+.attendance-main-stat {
+    min-height: 170px;
+
+    padding:
+        23px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e2e2e2;
+}
+
+
+.attendance-main-ring {
+    --percentage: 0;
+
+    width: 105px;
+    height: 105px;
+
+    flex:
+        0
+        0
+        105px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background:
+        conic-gradient(
+            #d52b1e
+            calc(
+                var(--percentage)
+                *
+                1%
+            ),
+            #eeeeee
+            0
+        );
+}
+
+
+.attendance-main-ring > div {
+    width: 80px;
+    height: 80px;
+
+    display: grid;
+    place-content: center;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    text-align: center;
+}
+
+
+.attendance-main-ring strong {
+    display: block;
+
+    color: #111111;
+
+    font-size: 1.3rem;
+}
+
+
+.attendance-main-ring span {
+    margin-top: 2px;
+
+    color: #8c8c8c;
+
+    font-size: 0.48rem;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-stat-label {
+    color: #d52b1e;
+
+    font-size: 0.54rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-main-stat h3 {
+    margin:
+        5px
+        0;
+
+    font-size: 0.92rem;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-main-stat p {
+    margin: 0;
+
+    color: #818181;
+
+    font-size: 0.61rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SMALL STATS
+========================================================= */
+
+.attendance-stat-card {
+    position: relative;
+
+    padding:
+        22px
+        17px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e2e2e2;
+
+    overflow: hidden;
+}
+
+
+.attendance-stat-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 4px;
+    height: 100%;
+}
+
+
+.attendance-stat-card.early::before {
+    background: #269541;
+}
+
+
+.attendance-stat-card.late::before {
+    background: #d89200;
+}
+
+
+.attendance-stat-card.absent::before {
+    background: #d52b1e;
+}
+
+
+.attendance-stat-card.excused::before {
+    background: #777777;
+}
+
+
+.attendance-stat-card span {
+    color: #777777;
+
+    font-size: 0.53rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-stat-card strong {
+    margin-top: 8px;
+
+    display: block;
+
+    color: #111111;
+
+    font-size: 1.5rem;
+}
+
+
+.attendance-stat-card small {
+    margin-top: 2px;
+
+    color: #999999;
+
+    font-size: 0.51rem;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   CHECK IN
+========================================================= */
+
+.attendance-checkin-section {
+    margin-top: 32px;
+}
+
+
+.attendance-section-heading {
+    margin-bottom: 17px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+.attendance-section-heading > div > span {
+    color: #d52b1e;
+
+    font-size: 0.56rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-section-heading h2 {
+    margin:
+        4px
+        0
+        0;
+
+    color: #111111;
+
+    font-size: 1.15rem;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-section-heading > p {
+    max-width: 480px;
+
+    margin: 0;
+
+    color: #888888;
+
+    font-size: 0.61rem;
+
+    line-height: 1.6;
+
+    text-align: right;
+}
+
+
+.attendance-checkin-options {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap: 16px;
+}
+
+
+.attendance-checkin-option {
+    padding:
+        24px;
+
+    display: grid;
+
+    grid-template-columns:
+        auto
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e2e2e2;
+
+    border-top:
+        3px solid
+        #d52b1e;
+}
+
+
+.checkin-option-number {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    color: #ffffff;
+
+    background: #111111;
+
+    border-radius: 50%;
+
+    font-size: 0.59rem;
+
+    font-weight: 900;
+}
+
+
+.checkin-option-content > span {
+    color: #d52b1e;
+
+    font-size: 0.51rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.checkin-option-content h3 {
+    margin:
+        4px
+        0
+        5px;
+
+    color: #111111;
+
+    font-size: 0.83rem;
+
+    text-transform: uppercase;
+}
+
+
+.checkin-option-content p {
+    margin: 0;
+
+    color: #858585;
+
+    font-size: 0.61rem;
+
+    line-height: 1.6;
+}
+
+
+.attendance-checkin-option button {
+    min-width: 105px;
+    min-height: 42px;
+
+    padding:
+        0
+        13px;
+
+    border: 0;
+
+    color: #ffffff;
+
+    background: #d52b1e;
+
+    font-size: 0.57rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-checkin-option button:hover {
+    background: #ad2118;
+}
+
+
+/* =========================================================
+   PANELS
+========================================================= */
+
+.attendance-panel {
+    margin-top: 30px;
+
+    padding:
+        24px;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e2e2e2;
+}
+
+
+.attendance-panel-heading {
+    margin-bottom: 18px;
+}
+
+
+.attendance-panel-heading span,
+.attendance-history-header > div > span {
+    color: #d52b1e;
+
+    font-size: 0.55rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-panel-heading h2,
+.attendance-history-header h2 {
+    margin:
+        4px
+        0
+        0;
+
+    color: #111111;
+
+    font-size: 1.08rem;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ATTENDANCE SESSIONS
+========================================================= */
+
+.attendance-session-list {
+    display: grid;
+
+    gap: 10px;
+}
+
+
+.attendance-session-card {
+    padding:
+        16px;
+
+    display: grid;
+
+    grid-template-columns:
+        55px
+        minmax(
+            0,
+            1fr
+        )
+        auto;
+
+    align-items: center;
+
+    gap: 18px;
+
+    border:
+        1px solid
+        #ededed;
+
+    background: #fafafa;
+}
+
+
+.attendance-session-date {
+    width: 55px;
+    height: 59px;
+
+    display: grid;
+    place-content: center;
+
+    color: #ffffff;
+
+    background: #111111;
+
+    text-align: center;
+}
+
+
+.attendance-session-date strong,
+.attendance-session-date span {
+    display: block;
+}
+
+
+.attendance-session-date strong {
+    font-size: 1.05rem;
+}
+
+
+.attendance-session-date span {
+    color: #d52b1e;
+
+    font-size: 0.51rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-session-meta {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.attendance-session-meta > span:first-child {
+    color: #d52b1e;
+
+    font-size: 0.52rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-session-status {
+    padding:
+        4px
+        7px;
+
+    font-size: 0.49rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-session-status.open {
+    color: #14682a;
+
+    background: #e4f5e8;
+}
+
+
+.attendance-session-status.upcoming {
+    color: #646464;
+
+    background: #e9e9e9;
+}
+
+
+.attendance-session-details h3 {
+    margin:
+        5px
+        0
+        4px;
+
+    font-size: 0.76rem;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-session-details p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 0.59rem;
+}
+
+
+.attendance-session-details small {
+    margin-top: 5px;
+
+    display: block;
+
+    color: #d52b1e;
+
+    font-size: 0.52rem;
+
+    font-weight: 900;
+}
+
+
+.attendance-session-action button {
+    min-width: 90px;
+
+    min-height: 38px;
+
+    padding:
+        0
+        12px;
+
+    border: 0;
+
+    color: #ffffff;
+
+    background: #d52b1e;
+
+    font-size: 0.55rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-session-action span {
+    color: #999999;
+
+    font-size: 0.53rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MONTHLY ATTENDANCE
+========================================================= */
+
+.monthly-attendance-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            4,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap: 14px;
+}
+
+
+.monthly-attendance-card {
+    padding:
+        17px;
+
+    background: #f8f8f8;
+
+    border:
+        1px solid
+        #ededed;
+}
+
+
+.monthly-attendance-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+
+.monthly-attendance-top strong {
+    font-size: 0.63rem;
+
+    text-transform: uppercase;
+}
+
+
+.monthly-attendance-top span {
+    color: #d52b1e;
+
+    font-size: 0.66rem;
+
+    font-weight: 900;
+}
+
+
+.attendance-progress {
+    width: 100%;
+    height: 6px;
+
+    margin-top: 13px;
+
+    overflow: hidden;
+
+    background: #dddddd;
+}
+
+
+.attendance-progress span {
+    height: 100%;
+
+    display: block;
+
+    background: #d52b1e;
+}
+
+
+/* =========================================================
+   HISTORY HEADER
+========================================================= */
+
+.attendance-history-header {
+    margin-bottom: 18px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   FILTERS
+========================================================= */
+
+.attendance-filters {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.attendance-filters select {
+    width: auto;
+
+    min-width: 145px;
+    min-height: 39px;
+
+    padding:
+        0
+        30px
+        0
+        11px;
+
+    border:
+        1px solid
+        #dddddd;
+
+    color: #555555;
+
+    background: #ffffff;
+
+    font-size: 0.56rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   HISTORY TABLE
+========================================================= */
+
+.attendance-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.attendance-history-table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+.attendance-history-table th {
+    padding:
+        12px
+        13px;
+
+    color: #ffffff;
+
+    background: #111111;
+
+    font-size: 0.54rem;
+
+    font-weight: 900;
+
+    text-align: left;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-history-table td {
+    padding:
+        14px
+        13px;
+
+    color: #666666;
+
+    border-bottom:
+        1px solid
+        #eeeeee;
+
+    font-size: 0.61rem;
+}
+
+
+.attendance-history-table td strong {
+    color: #222222;
+}
+
+
+.attendance-history-status {
+    padding:
+        5px
+        8px;
+
+    display: inline-flex;
+
+    font-size: 0.49rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-history-status.early {
+    color: #166d2a;
+
+    background: #e6f5e9;
+}
+
+
+.attendance-history-status.late {
+    color: #946400;
+
+    background: #fff1cf;
+}
+
+
+.attendance-history-status.absent {
+    color: #981b13;
+
+    background: #ffe6e4;
+}
+
+
+.attendance-history-status.excused {
+    color: #565656;
+
+    background: #eeeeee;
+}
+
+
+.attendance-empty-state {
+    padding:
+        30px;
+
+    color: #888888;
+
+    background: #f7f7f7;
+
+    font-size: 0.64rem;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   ATTENDANCE MODALS
+========================================================= */
+
+.attendance-modal-card {
+    max-width: 475px;
+}
+
+
+/* =========================================================
+   QR SCANNER
+========================================================= */
+
+.attendance-qr-scanner {
+    margin-top: 24px;
+}
+
+
+.scanner-frame {
+    position: relative;
+
+    min-height: 280px;
+
+    display: grid;
+    place-content: center;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            145deg,
+            #161616,
+            #060606
+        );
+
+    text-align: center;
+}
+
+
+.scanner-frame strong,
+.scanner-frame small {
+    position: relative;
+
+    z-index: 3;
+
+    display: block;
+}
+
+
+.scanner-frame strong {
+    font-size: 0.75rem;
+
+    text-transform: uppercase;
+}
+
+
+.scanner-frame small {
+    max-width: 230px;
+
+    margin:
+        6px
+        auto
+        0;
+
+    color: #888888;
+
+    font-size: 0.57rem;
+
+    line-height: 1.5;
+}
+
+
+.scanner-corner {
+    position: absolute;
+
+    width: 45px;
+    height: 45px;
+
+    border-color: #d52b1e;
+}
+
+
+.scanner-corner.top-left {
+    top: 35px;
+    left: 35px;
+
+    border-top:
+        4px solid
+        #d52b1e;
+
+    border-left:
+        4px solid
+        #d52b1e;
+}
+
+
+.scanner-corner.top-right {
+    top: 35px;
+    right: 35px;
+
+    border-top:
+        4px solid
+        #d52b1e;
+
+    border-right:
+        4px solid
+        #d52b1e;
+}
+
+
+.scanner-corner.bottom-left {
+    bottom: 35px;
+    left: 35px;
+
+    border-bottom:
+        4px solid
+        #d52b1e;
+
+    border-left:
+        4px solid
+        #d52b1e;
+}
+
+
+.scanner-corner.bottom-right {
+    right: 35px;
+    bottom: 35px;
+
+    border-right:
+        4px solid
+        #d52b1e;
+
+    border-bottom:
+        4px solid
+        #d52b1e;
+}
+
+
+.scanner-line {
+    position: absolute;
+
+    top: 50%;
+    left: 15%;
+
+    width: 70%;
+    height: 2px;
+
+    background: #d52b1e;
+
+    box-shadow:
+        0 0 12px
+        rgba(
+            213,
+            43,
+            30,
+            0.8
+        );
+}
+
+
+/* =========================================================
+   CODE MODAL
+========================================================= */
+
+.attendance-modal-code-form {
+    margin-top: 22px;
+
+    display: grid;
+
+    gap: 12px;
+}
+
+
+.attendance-modal-code-form input {
+    min-height: 62px;
+
+    padding:
+        0
+        15px;
+
+    border:
+        1px solid
+        #cccccc;
+
+    color: #111111;
+
+    background: #ffffff;
+
+    font-size: 1.5rem;
+
+    font-weight: 900;
+
+    letter-spacing: 11px;
+
+    text-align: center;
+}
+
+
+.attendance-modal-code-form button {
+    min-height: 48px;
+
+    border: 0;
+
+    color: #ffffff;
+
+    background: #d52b1e;
+
+    font-size: 0.61rem;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-checkin-message {
+    margin-top: 15px;
+
+    padding:
+        13px;
+
+    color: #176c2b;
+
+    background: #e7f5ea;
+
+    border-left:
+        4px solid
+        #23853a;
+
+    font-size: 0.61rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CHECK-IN CHOICE
+========================================================= */
+
+.attendance-choice-grid {
+    margin-top: 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap: 12px;
+}
+
+
+.attendance-choice-grid button {
+    min-height: 120px;
+
+    padding:
+        20px;
+
+    border:
+        1px solid
+        #dddddd;
+
+    background: #f7f7f7;
+
+    text-align: left;
+}
+
+
+.attendance-choice-grid button:hover {
+    border-color: #d52b1e;
+}
+
+
+.attendance-choice-grid strong,
+.attendance-choice-grid span {
+    display: block;
+}
+
+
+.attendance-choice-grid strong {
+    color: #111111;
+
+    font-size: 0.72rem;
+
+    text-transform: uppercase;
+}
+
+
+.attendance-choice-grid span {
+    margin-top: 6px;
+
+    color: #888888;
+
+    font-size: 0.57rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1250px) {
+
+    .attendance-summary {
+        grid-template-columns:
+            repeat(
+                4,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+    }
+
+
+    .attendance-main-stat {
+        grid-column:
+            1 / -1;
+    }
+
+}
+
+
+@media (max-width: 950px) {
+
+    .attendance-checkin-options {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .monthly-attendance-grid {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+    }
+
+
+    .attendance-history-header {
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .attendance-hero {
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+    }
+
+
+    .attendance-member-id {
+        width: 100%;
+    }
+
+
+    .attendance-summary {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+    }
+
+
+    .attendance-main-stat {
+        grid-column:
+            1 / -1;
+
+        flex-direction:
+            column;
+
+        align-items:
+            flex-start;
+    }
+
+
+    .attendance-section-heading {
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+    }
+
+
+    .attendance-section-heading > p {
+        text-align: left;
+    }
+
+
+    .attendance-checkin-option {
+        grid-template-columns:
+            auto
+            1fr;
+    }
+
+
+    .attendance-checkin-option button {
+        grid-column:
+            1 / -1;
+
+        width: 100%;
+    }
+
+
+    .attendance-session-card {
+        grid-template-columns:
+            52px
+            1fr;
+    }
+
+
+    .attendance-session-action {
+        grid-column:
+            1 / -1;
+    }
+
+
+    .attendance-session-action button {
+        width: 100%;
+    }
+
+
+    .attendance-filters {
+        width: 100%;
+
+        flex-direction:
+            column;
+    }
+
+
+    .attendance-filters select {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .attendance-hero {
+        padding:
+            24px
+            20px;
+    }
+
+
+    .attendance-hero h2 {
+        font-size: 1.5rem;
+    }
+
+
+    .attendance-summary {
+        grid-template-columns:
+            1fr
+            1fr;
+    }
+
+
+    .attendance-stat-card {
+        padding:
+            18px
+            14px;
+    }
+
+
+    .attendance-panel {
+        padding:
+            18px;
+    }
+
+
+    .monthly-attendance-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .attendance-choice-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+}

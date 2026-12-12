@@ -1,0 +1,1238 @@
+/* =========================================================
+   EAST RAND VETERAN — MATCH CENTRE SHARED UI
+========================================================= */
+
+.match-centre-shell {
+    width: min(92%, 1280px);
+    margin-inline: auto;
+}
+
+.match-centre-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--club-red, #e10600);
+    font-size: .72rem;
+    font-weight: 900;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+.match-centre-kicker::before {
+    content: "";
+    width: 28px;
+    height: 3px;
+    border-radius: 999px;
+    background: currentColor;
+}
+
+.match-centre-hero {
+    position: relative;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+    background: url("../images/hero-stadium.png") center 47% / cover no-repeat;
+}
+
+.match-centre-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(7, 7, 9, .98) 0%, rgba(7, 7, 9, .87) 42%, rgba(7, 7, 9, .47) 74%, rgba(7, 7, 9, .24) 100%),
+        linear-gradient(0deg, rgba(7, 7, 9, .45), transparent 56%);
+}
+
+.match-centre-hero__content {
+    position: relative;
+    z-index: 2;
+    padding: 72px 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    align-items: end;
+    gap: 70px;
+}
+
+.match-centre-hero__copy {
+    max-width: 760px;
+}
+
+.match-centre-hero__copy h1 {
+    margin: 14px 0 18px;
+    color: #fff;
+    font-size: clamp(4rem, 8vw, 7rem);
+    font-weight: 950;
+    letter-spacing: -.065em;
+    line-height: .86;
+    text-transform: uppercase;
+}
+
+.match-centre-hero__copy p {
+    max-width: 680px;
+    margin: 0;
+    color: rgba(255, 255, 255, .76);
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.match-centre-season-card {
+    min-height: 190px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(12px);
+}
+
+.match-centre-season-card span,
+.match-centre-season-card small {
+    color: rgba(255, 255, 255, .62);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.match-centre-season-card strong {
+    margin: 4px 0 3px;
+    color: #fff;
+    font-size: 3.3rem;
+    font-weight: 950;
+    letter-spacing: -.06em;
+    line-height: 1;
+}
+
+.match-centre-nav {
+    position: relative;
+    z-index: 5;
+    border-bottom: 1px solid #e7e7eb;
+    background: #fff;
+}
+
+.match-centre-nav__inner {
+    min-height: 68px;
+    display: flex;
+    align-items: stretch;
+    gap: 34px;
+}
+
+.match-centre-nav a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    color: #65666d;
+    font-size: .72rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.match-centre-nav a:hover,
+.match-centre-nav a.active {
+    color: #111115;
+}
+
+.match-centre-nav a.active::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 4px;
+    border-radius: 4px 4px 0 0;
+    background: var(--club-red, #e10600);
+}
+
+.section-heading-row {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.section-heading-row h2,
+.schedule-heading h2,
+.matchday-details-heading h2,
+.performance-heading h2,
+.history-heading h2 {
+    margin: 9px 0 0;
+    color: #111115;
+    font-size: clamp(2.5rem, 5vw, 4.35rem);
+    font-weight: 950;
+    letter-spacing: -.055em;
+    line-height: .95;
+    text-transform: uppercase;
+}
+
+.competition-badge,
+.team-badge,
+.location-pill,
+.countdown-pill,
+.result-state {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    font-size: .64rem;
+    font-weight: 900;
+    letter-spacing: .065em;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.competition-badge {
+    min-height: 28px;
+    padding: 0 11px;
+    color: #33343a;
+    background: #f1f2f4;
+    border: 1px solid #e5e6e9;
+}
+
+.competition-badge--league {
+    color: #8a2100;
+    background: #fff0e9;
+    border-color: #ffd9c8;
+}
+
+.competition-badge--external {
+    color: #164a7a;
+    background: #eef6ff;
+    border-color: #d9eaff;
+}
+
+.competition-badge--indoor {
+    color: #5b347d;
+    background: #f6effc;
+    border-color: #e8d9f5;
+}
+
+.team-badge {
+    min-height: 28px;
+    margin-left: 7px;
+    padding: 0 11px;
+    color: #fff;
+    background: #171719;
+}
+
+.countdown-pill {
+    min-height: 42px;
+    padding: 0 17px;
+    color: #fff;
+    background: var(--club-red, #e10600);
+}
+
+.featured-club {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.featured-club img,
+.opponent-crest--large {
+    width: 116px;
+    height: 116px;
+}
+
+.featured-club img {
+    object-fit: contain;
+}
+
+.opponent-crest {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #25262b;
+    border: 4px solid #f0f0f2;
+    font-size: .63rem;
+    font-weight: 950;
+    letter-spacing: -.02em;
+}
+
+.opponent-crest--large {
+    border-width: 7px;
+    font-size: 1.05rem;
+}
+
+.featured-club > span {
+    margin-top: 16px;
+    color: #8b8c93;
+    font-size: .62rem;
+    font-weight: 900;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.featured-club h3 {
+    margin: 6px 0 0;
+    color: #151519;
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 900;
+    letter-spacing: -.03em;
+    line-height: 1.18;
+    text-transform: uppercase;
+}
+
+.schedule-filters,
+.history-filters {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.schedule-filters label,
+.history-filters label {
+    display: grid;
+    gap: 6px;
+}
+
+.schedule-filters label > span,
+.history-filters label > span {
+    color: #8a8b91;
+    font-size: .61rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.schedule-filters select,
+.history-filters select {
+    min-width: 180px;
+    height: 44px;
+    padding: 0 38px 0 13px;
+    border: 1px solid #dadbe0;
+    border-radius: 10px;
+    color: #25262b;
+    background: #fff;
+    font: inherit;
+    font-size: .76rem;
+    font-weight: 800;
+    outline: 0;
+    cursor: pointer;
+}
+
+.schedule-filters select:focus,
+.history-filters select:focus {
+    border-color: var(--club-red, #e10600);
+    box-shadow: 0 0 0 3px rgba(225, 6, 0, .08);
+}
+
+.match-centre-empty {
+    margin-top: 18px;
+    padding: 32px;
+    border: 1px dashed #d6d7dc;
+    border-radius: 14px;
+    text-align: center;
+    background: #fafafa;
+}
+
+.match-centre-empty strong,
+.match-centre-empty span {
+    display: block;
+}
+
+.match-centre-empty strong {
+    color: #222329;
+    font-size: 1rem;
+}
+
+.match-centre-empty span {
+    margin-top: 4px;
+    color: #777880;
+    font-size: .82rem;
+}
+
+.match-centre-cta {
+    color: #fff;
+    background: #0b0b0d;
+}
+
+.match-centre-cta__inner {
+    min-height: 245px;
+    padding: 56px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 42px;
+}
+
+.match-centre-cta h2 {
+    max-width: 720px;
+    margin: 10px 0 0;
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3.7rem);
+    font-weight: 950;
+    letter-spacing: -.055em;
+    line-height: .98;
+    text-transform: uppercase;
+}
+
+.match-centre-cta__actions {
+    display: flex;
+    gap: 10px;
+}
+
+.primary-action,
+.secondary-action {
+    min-height: 48px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: .68rem;
+    font-weight: 900;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.primary-action {
+    color: #fff;
+    background: var(--club-red, #e10600);
+    border: 1px solid var(--club-red, #e10600);
+}
+
+.secondary-action {
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .23);
+}
+
+.primary-action:hover,
+.secondary-action:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-action:hover {
+    border-color: rgba(255, 255, 255, .55);
+    background: rgba(255, 255, 255, .06);
+}
+
+@media (max-width: 1000px) {
+    .match-centre-hero__content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .match-centre-season-card {
+        min-height: auto;
+        width: min(100%, 360px);
+    }
+
+    .schedule-heading,
+    .history-heading,
+    .performance-heading {
+        grid-template-columns: 1fr !important;
+        gap: 26px !important;
+    }
+
+    .match-centre-cta__inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 760px) {
+    .match-centre-hero {
+        min-height: 390px;
+    }
+
+    .match-centre-hero__content {
+        padding: 58px 0;
+    }
+
+    .match-centre-hero__copy h1 {
+        font-size: clamp(3.7rem, 19vw, 5.3rem);
+    }
+
+    .match-centre-season-card {
+        display: none;
+    }
+
+    .match-centre-nav {
+        overflow-x: auto;
+    }
+
+    .match-centre-nav__inner {
+        width: max-content;
+        min-width: 92%;
+        margin-left: 4%;
+        gap: 28px;
+    }
+
+    .section-heading-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .schedule-filters,
+    .history-filters {
+        width: 100%;
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .schedule-filters select,
+    .history-filters select {
+        width: 100%;
+    }
+
+    .match-centre-cta__actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .primary-action,
+    .secondary-action {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   V20 — FIXTURES SELF-CONTAINED LAYOUT
+   The Fixtures page intentionally loads only match-centre.css.
+========================================================= */
+/* =========================================================
+   FIXTURES — PROFESSIONAL MATCH CENTRE
+========================================================= */
+
+.next-fixture-section {
+    padding: 86px 0 96px;
+    background: #f5f6f8;
+}
+
+.featured-fixture-card {
+    overflow: hidden;
+    border: 1px solid #e4e5e9;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 24px 70px rgba(18, 18, 22, .09);
+}
+
+.featured-fixture-card__meta {
+    min-height: 62px;
+    padding: 15px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #ededf0;
+    background: #fcfcfd;
+}
+
+.featured-fixture-card__meta time {
+    color: #6f7077;
+    font-size: .72rem;
+    font-weight: 850;
+    text-transform: uppercase;
+}
+
+.featured-fixture-card__main {
+    min-height: 320px;
+    padding: 42px clamp(28px, 6vw, 78px);
+    display: grid;
+    grid-template-columns: 1fr 200px 1fr;
+    align-items: center;
+    gap: 38px;
+}
+
+.featured-fixture-card__kickoff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.featured-fixture-card__kickoff > span {
+    color: #8a8b91;
+    font-size: .62rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.featured-fixture-card__kickoff strong {
+    margin: 4px 0 10px;
+    color: #121216;
+    font-size: clamp(2.9rem, 6vw, 4.7rem);
+    font-weight: 950;
+    letter-spacing: -.07em;
+    line-height: .95;
+}
+
+.featured-fixture-card__kickoff small {
+    min-width: 48px;
+    height: 30px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    color: #fff;
+    background: #141418;
+    font-size: .65rem;
+    font-weight: 900;
+}
+
+.featured-fixture-card__footer {
+    min-height: 72px;
+    padding: 17px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    color: #fff;
+    background: #111115;
+}
+
+.fixture-venue-block span,
+.fixture-venue-block strong {
+    display: block;
+}
+
+.fixture-venue-block span {
+    color: #8e8f97;
+    font-size: .6rem;
+    font-weight: 900;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.fixture-venue-block strong {
+    margin-top: 2px;
+    font-size: .84rem;
+}
+
+.fixture-location-block {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.location-pill {
+    min-height: 28px;
+    padding: 0 11px;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, .15);
+    background: rgba(255, 255, 255, .08);
+}
+
+.fixture-location-block a {
+    color: #fff;
+    font-size: .69rem;
+    font-weight: 850;
+}
+
+.fixture-location-block a:hover {
+    color: var(--club-red, #e10600);
+}
+
+.fixture-schedule-section {
+    padding: 96px 0 104px;
+    background: #fff;
+}
+
+.schedule-heading {
+    margin-bottom: 34px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 48px;
+}
+
+.schedule-heading p {
+    max-width: 590px;
+    margin: 12px 0 0;
+    color: #777880;
+    font-size: .87rem;
+}
+
+.fixture-list {
+    display: grid;
+    gap: 10px;
+}
+
+.fixture-row-card {
+    min-height: 112px;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: 76px 190px minmax(390px, 1fr) 155px;
+    align-items: center;
+    gap: 22px;
+    border: 1px solid #e4e5e9;
+    border-radius: 14px;
+    background: #fff;
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.fixture-row-card:hover {
+    transform: translateY(-2px);
+    border-color: #d8d9df;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .055);
+}
+
+.fixture-date-tile {
+    width: 66px;
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #f4f5f7;
+    text-transform: uppercase;
+}
+
+.fixture-date-tile strong {
+    color: #141418;
+    font-size: 1.75rem;
+    font-weight: 950;
+    letter-spacing: -.04em;
+    line-height: 1;
+}
+
+.fixture-date-tile span {
+    margin-top: 3px;
+    color: var(--club-red, #e10600);
+    font-size: .62rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+}
+
+.fixture-context {
+    min-width: 0;
+}
+
+.fixture-context > strong,
+.fixture-context > small {
+    display: block;
+}
+
+.fixture-context > strong {
+    margin-top: 8px;
+    color: #28292f;
+    font-size: .76rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.fixture-context > small {
+    margin-top: 2px;
+    color: #8a8b92;
+    font-size: .68rem;
+}
+
+.fixture-clubs {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 1fr 42px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.fixture-club {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.fixture-club--home {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.fixture-club--away {
+    justify-content: flex-start;
+}
+
+.fixture-club img {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    object-fit: contain;
+}
+
+.fixture-club > span {
+    min-width: 0;
+    color: #18181c;
+    font-size: .85rem;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.fixture-versus {
+    width: 38px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    color: #8a8b91;
+    background: #f3f4f6;
+    font-size: .58rem;
+    font-weight: 900;
+}
+
+.fixture-kickoff {
+    text-align: right;
+}
+
+.fixture-kickoff > span,
+.fixture-kickoff > strong,
+.fixture-kickoff > small {
+    display: block;
+}
+
+.fixture-kickoff > span {
+    color: #9a9ba2;
+    font-size: .58rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.fixture-kickoff > strong {
+    margin-top: 1px;
+    color: #121216;
+    font-size: 1.25rem;
+    font-weight: 950;
+}
+
+.fixture-kickoff > small {
+    margin-top: 3px;
+    color: #777880;
+    font-size: .65rem;
+    line-height: 1.3;
+}
+
+.matchday-details-section {
+    padding: 92px 0;
+    background: #f5f6f8;
+}
+
+.matchday-details-heading {
+    margin-bottom: 34px;
+}
+
+.matchday-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #e2e3e7;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.matchday-details-grid article {
+    min-height: 230px;
+    padding: 32px;
+    border-right: 1px solid #e7e8eb;
+}
+
+.matchday-details-grid article:last-child {
+    border-right: 0;
+}
+
+.detail-number {
+    color: var(--club-red, #e10600);
+    font-size: .72rem;
+    font-weight: 950;
+    letter-spacing: .1em;
+}
+
+.matchday-details-grid h3 {
+    margin: 34px 0 9px;
+    color: #19191d;
+    font-size: 1.08rem;
+    font-weight: 900;
+}
+
+.matchday-details-grid p {
+    margin: 0;
+    color: #73747b;
+    font-size: .82rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+    .fixture-row-card {
+        grid-template-columns: 76px 170px minmax(340px, 1fr);
+    }
+
+    .fixture-kickoff {
+        grid-column: 2 / -1;
+        padding-top: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 9px;
+        border-top: 1px solid #eeeeef;
+    }
+
+    .fixture-kickoff > span,
+    .fixture-kickoff > strong,
+    .fixture-kickoff > small {
+        display: inline;
+        margin: 0;
+    }
+}
+
+@media (max-width: 850px) {
+    .featured-fixture-card__main {
+        grid-template-columns: 1fr 140px 1fr;
+        padding-inline: 24px;
+    }
+
+    .fixture-row-card {
+        grid-template-columns: 72px 1fr;
+    }
+
+    .fixture-context {
+        align-self: center;
+    }
+
+    .fixture-clubs {
+        grid-column: 1 / -1;
+        padding: 16px 8px 3px;
+        border-top: 1px solid #ededf0;
+    }
+
+    .fixture-kickoff {
+        grid-column: 1 / -1;
+    }
+
+    .matchday-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .matchday-details-grid article {
+        min-height: auto;
+        border-right: 0;
+        border-bottom: 1px solid #e7e8eb;
+    }
+
+    .matchday-details-grid article:last-child {
+        border-bottom: 0;
+    }
+}
+
+@media (max-width: 620px) {
+    .next-fixture-section,
+    .fixture-schedule-section,
+    .matchday-details-section {
+        padding: 72px 0;
+    }
+
+    .featured-fixture-card__meta,
+    .featured-fixture-card__footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .featured-fixture-card__main {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 34px 20px;
+    }
+
+    .featured-fixture-card__kickoff {
+        order: -1;
+    }
+
+    .featured-fixture-card__kickoff strong {
+        font-size: 3.6rem;
+    }
+
+    .fixture-location-block {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .fixture-row-card {
+        padding: 13px;
+        gap: 14px;
+    }
+
+    .fixture-clubs {
+        grid-template-columns: 1fr 34px 1fr;
+        gap: 6px;
+    }
+
+    .fixture-club {
+        gap: 7px;
+    }
+
+    .fixture-club--home {
+        align-items: flex-end;
+        flex-direction: column-reverse;
+    }
+
+    .fixture-club--away {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fixture-club > span {
+        font-size: .72rem;
+    }
+
+    .fixture-club img,
+    .opponent-crest {
+        width: 40px;
+        height: 40px;
+    }
+
+    .fixture-kickoff {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        text-align: left;
+    }
+}
+
+
+/* V20 fixture schedule refinements */
+.fixture-schedule-section .match-centre-shell {
+    width: min(92%, 1180px);
+}
+
+.fixture-schedule-section .schedule-heading {
+    margin-bottom: 30px;
+}
+
+.fixture-schedule-section .schedule-filters select {
+    min-width: 210px;
+    height: 50px;
+    border-radius: 12px;
+}
+
+.fixture-schedule-section .fixture-list {
+    display: grid;
+    gap: 14px;
+}
+
+.fixture-schedule-section .fixture-row-card {
+    width: 100%;
+    min-height: 122px;
+    padding: 18px 20px;
+    display: grid;
+    grid-template-columns: 74px 178px minmax(0, 1fr) 145px;
+    align-items: center;
+    gap: 20px;
+    overflow: hidden;
+    border: 1px solid #e4e5e9;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(18, 18, 22, .025);
+}
+
+.fixture-schedule-section .fixture-date-tile {
+    width: 66px;
+    height: 78px;
+    flex: 0 0 66px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ececef;
+    border-radius: 12px;
+    background: #f6f6f8;
+}
+
+.fixture-schedule-section .fixture-context {
+    min-width: 0;
+}
+
+.fixture-schedule-section .fixture-context > strong {
+    margin-top: 8px;
+    font-size: .78rem;
+}
+
+.fixture-schedule-section .fixture-clubs {
+    min-width: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+}
+
+.fixture-schedule-section .fixture-club {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fixture-schedule-section .fixture-club--home {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.fixture-schedule-section .fixture-club--away {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.fixture-schedule-section .fixture-club > span {
+    min-width: 0;
+    max-width: 170px;
+    overflow-wrap: anywhere;
+    color: #141418;
+    font-size: .88rem;
+    font-weight: 900;
+    line-height: 1.22;
+    text-transform: uppercase;
+}
+
+.fixture-schedule-section .fixture-club img,
+.fixture-schedule-section .fixture-club .opponent-crest {
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+}
+
+.fixture-schedule-section .fixture-versus {
+    width: 42px;
+    height: 34px;
+    margin-inline: auto;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e8e8ec;
+    border-radius: 9px;
+    color: #55565d;
+    background: #f5f5f7;
+    font-size: .62rem;
+    font-weight: 950;
+}
+
+.fixture-schedule-section .fixture-kickoff {
+    min-width: 0;
+    text-align: right;
+}
+
+.fixture-schedule-section .fixture-kickoff > strong {
+    font-size: 1.35rem;
+}
+
+@media (max-width: 1050px) {
+    .fixture-schedule-section .fixture-row-card {
+        grid-template-columns: 74px minmax(0, 1fr) 135px;
+    }
+
+    .fixture-schedule-section .fixture-context {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .fixture-schedule-section .fixture-clubs {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        padding: 16px 10px 2px;
+        border-top: 1px solid #ededf0;
+    }
+
+    .fixture-schedule-section .fixture-kickoff {
+        grid-column: 3;
+        grid-row: 1;
+    }
+}
+
+@media (max-width: 760px) {
+    .fixture-schedule-section .schedule-heading {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .fixture-schedule-section .schedule-filters {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fixture-schedule-section .schedule-filters select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .fixture-schedule-section .fixture-row-card {
+        grid-template-columns: 68px minmax(0, 1fr);
+        gap: 14px;
+        padding: 15px;
+    }
+
+    .fixture-schedule-section .fixture-context {
+        grid-column: 2;
+    }
+
+    .fixture-schedule-section .fixture-kickoff {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        padding-top: 12px;
+        display: flex;
+        align-items: baseline;
+        justify-content: flex-start;
+        gap: 8px;
+        border-top: 1px solid #ededf0;
+        text-align: left;
+    }
+
+    .fixture-schedule-section .fixture-kickoff > span,
+    .fixture-schedule-section .fixture-kickoff > strong,
+    .fixture-schedule-section .fixture-kickoff > small {
+        display: inline;
+        margin: 0;
+    }
+
+    .fixture-schedule-section .fixture-clubs {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        grid-template-columns: 1fr 36px 1fr;
+        gap: 8px;
+        padding-inline: 0;
+    }
+
+    .fixture-schedule-section .fixture-club {
+        gap: 8px;
+    }
+
+    .fixture-schedule-section .fixture-club--home {
+        align-items: flex-end;
+        flex-direction: column-reverse;
+    }
+
+    .fixture-schedule-section .fixture-club--away {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fixture-schedule-section .fixture-club > span {
+        max-width: 100%;
+        font-size: .72rem;
+    }
+
+    .fixture-schedule-section .fixture-club img,
+    .fixture-schedule-section .fixture-club .opponent-crest {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+}
+
+@media (max-width: 520px) {
+    .fixture-schedule-section .schedule-filters {
+        grid-template-columns: 1fr;
+    }
+}
