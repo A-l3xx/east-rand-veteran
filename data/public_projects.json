@@ -1,0 +1,111 @@
+[
+    {
+        "id": "contemporary-kitchen",
+        "title": "Contemporary Kitchen Design",
+        "category": "Interior Design",
+        "status": "Illustrative photography",
+        "description": "Kitchen layouts, finishes and practical details to discuss during construction planning. Illustrative reference only.",
+        "cover": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "urban-development",
+        "title": "Urban Development Concept",
+        "category": "Commercial Construction",
+        "status": "Illustrative photography",
+        "description": "Larger-scale architecture and mixed-use development ideas for concept discussions. Illustrative reference only.",
+        "cover": "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "double-storey-home",
+        "title": "Double-Storey Home Concept",
+        "category": "Residential Construction",
+        "status": "Illustrative photography",
+        "description": "Two-level contemporary house design with generous glazing and open-plan living. Illustrative reference; not a verified RG project.",
+        "cover": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "commercial-building",
+        "title": "Commercial Building Concept",
+        "category": "Commercial Construction",
+        "status": "Illustrative photography",
+        "description": "Modern commercial building ideas and adaptable business spaces. Illustrative reference, not an RG-built property.",
+        "cover": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "family-living",
+        "title": "Family Living Spaces",
+        "category": "Interior Design",
+        "status": "Illustrative photography",
+        "description": "Open-plan living, natural light and refined finish selections for new-home briefs. Illustrative reference only.",
+        "cover": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "interior-finishes",
+        "title": "Architectural Interiors",
+        "category": "Interior Design",
+        "status": "Illustrative photography",
+        "description": "Interior design and quality-finish inspiration for future client project briefs. This does not depict RG-built interiors.",
+        "cover": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "family-home",
+        "title": "Modern Family Home",
+        "category": "Residential Construction",
+        "status": "Illustrative photography",
+        "description": "A warm and elegant residential design reference for clients planning new homes or renovations. Not a completed RG project.",
+        "cover": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "modern-residence",
+        "title": "Contemporary Residence",
+        "category": "Residential Construction",
+        "status": "Illustrative photography",
+        "description": "Modern residential exterior with refined materials, glazing and landscape design. Reference imagery only; not a verified RG project.",
+        "cover": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=82"
+        ]
+    },
+    {
+        "id": "office-fitout",
+        "title": "Office Interior Concept",
+        "category": "Commercial inspiration",
+        "status": "Photographic reference",
+        "description": "Contemporary office layout and fit-out reference for prospective business projects. Illustrative reference only.",
+        "cover": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=82",
+        "images": [
+            "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=82",
+            "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1400&q=82"
+        ]
+    }
+]
